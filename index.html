@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Cities</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-background">
+    <div class="container">
+        <div class="topbar">
+            <h1>Dunyodagi 50 ta shahar</h1>
+        </div>
+        <div class="controls">
+            <input class="input-value" type="text" placeholder="Search city..." />
+            <select class="sort-city">
+        <option value="">All</option>
+        <option value="inc">Population:▼</option>
+        <option value="dec">Population:▲</option>
+      </select>
+            <select class="filter-city">
+        <option value="all">Hamma qittalardan</option>
+        <option value="asia">Osiyo</option>
+        <option value="europe">Yevropa</option>
+        <option value="africa">Afrika</option>
+        <option value="northamerica">JanubiyAmerika</option>
+        <option value="southamerica">ShimoliyAmerika</option>
+        <option value="australia">Australia</option>
+      </select>
+        </div>
+        <div class="city"></div>
+        <div class="theme-area">
+            <label class="theme-switch">
+        <input class="theme-switch__checkbox" type="checkbox" />
+        <div class="theme-switch__container">
+          <div class="theme-switch__clouds"></div>
+          <div class="theme-switch__stars-container">
+            <svg
+              fill="none"
+              viewBox="0 0 144 55"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill="currentColor"
+                d="M135.831 3.00688C135.055 3.85027 134.111 4.29946 133 4.35447C134.111 4.40947 135.055 4.85867 135.831 5.71123C136.607 6.55462 136.996 7.56303 136.996 8.72727C136.996 7.95722 137.172 7.25134 137.525 6.59129C137.886 5.93124 138.372 5.39954 138.98 5.00535C139.598 4.60199 140.268 4.39114 141 4.35447C139.88 4.2903 138.936 3.85027 138.16 3.00688C137.384 2.16348 136.996 1.16425 136.996 0C136.996 1.16425 136.607 2.16348 135.831 3.00688Z"
+              ></path>
+            </svg>
+          </div>
+          <div class="theme-switch__circle-container">
+            <div class="theme-switch__sun-moon-container">
+              <div class="theme-switch__moon">
+                <div class="theme-switch__spot"></div>
+                <div class="theme-switch__spot"></div>
+                <div class="theme-switch__spot"></div>
+              </div>
+            </div>
+          </div>
+          <div class="theme-switch__shooting-star"></div>
+          <div class="theme-switch__shooting-star-2"></div>
+          <div class="theme-switch__meteor"></div>
+          <div class="theme-switch__stars-cluster">
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+          </div>
+          <div class="theme-switch__aurora"></div>
+          <div class="theme-switch__comets">
+            <div class="comet"></div>
+            <div class="comet"></div>
+          </div>
+        </div>
+      </label>
+        </div>
+        <svg style="position: absolute; width: 0; height: 0; overflow: hidden" aria-hidden="true">
+      <defs>
+        <filter id="sketchy">
+          <feTurbulence
+            type="turbulence"
+            baseFrequency="0.035 0.042"
+            numOctaves="4"
+            result="noise"
+            seed="42"
+          ></feTurbulence>
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="noise"
+            scale="4.5"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          ></feDisplacementMap>
+        </filter>
+        <filter id="sketchy-sm">
+          <feTurbulence
+            type="turbulence"
+            baseFrequency="0.06"
+            numOctaves="3"
+            result="noise"
+            seed="7"
+          ></feTurbulence>
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="noise"
+            scale="2.5"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          ></feDisplacementMap>
+        </filter>
+      </defs>
+    </svg>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
